@@ -1,0 +1,16 @@
+node_modules/
+.npm-cache/
+dist/
+coverage/
+qa/
+public/KmpAlgorithms.java
+*.class
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+*.local
+.DS_Store
+.idea/
+.vscode/
